@@ -31,6 +31,34 @@ const PROJECTS = [
       cardMediaIndex: 0
     },
     {
+      id: "farm-ar",
+      title: "FarmHand",
+      year: 2026,
+      featured: true,
+      categories: ["XR", "Unity"],
+      blurb: "RayNeo AR app that analyzes soil fertility for different crops.",
+      description:
+        "An AR-based farming assistance platform that analyzes soil conditions and crop health in real time. Awarded Silver Prize at MIT Reality Hack 2026.",
+      bullets: [
+        "Deployed on RayNeo X3 Pro AR glasses",
+        "Uses GPT-4o to process soil images and extract useful data, based on Cornell's CASH framework for soil assessment.",
+        "Includes a Wispr AI voice-controlled workflow integrating geospatial/environmental data",
+        "Designed environment assets in Blender/Fusion360, and coded AR logic in C# Unity Engine"
+      ],
+      tech: ["RayNeo", "Wispr", "CPT-4o", "Unity", "C#", "VR UX"],
+      links: [
+        { label: "GitHub Repo", url: "https://github.com/NSP13737/MITRealityHackRayNeo2026" },
+        { label: "Devpost Page", url: "https://devpost.com/software/farmer-hand?ref_content=user-portfolio&ref_feature=in_progress" }
+      ],
+      media: [
+        { type: "image", url: "media/farm_1.jpg", caption: "Title" },
+        { type: "image", url: "media/farm_2.jpg", caption: "Photo analysis" },
+        { type: "image", url: "media/farm_3.jpg", caption: "Crop selection" },
+        { type: "image", url: "media/farm_4.jpg", caption: "Crop growth animation" }
+      ],
+      cardMediaIndex: 0
+    },
+    {
       id: "kivy-gravity",
       title: "Mobile Gravity Simulator",
       year: 2025,
