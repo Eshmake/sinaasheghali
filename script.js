@@ -32,7 +32,7 @@ const PROJECTS = [
     },
     {
       id: "farm-ar",
-      title: "FarmHand",
+      title: "FarmHand AR",
       year: 2026,
       featured: true,
       categories: ["XR", "Unity"],
