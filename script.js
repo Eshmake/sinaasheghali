@@ -45,7 +45,7 @@ const PROJECTS = [
         "Includes a Wispr AI voice-controlled workflow integrating geospatial/environmental data",
         "Designed environment assets in Blender/Fusion360, and coded AR logic in C# Unity Engine"
       ],
-      tech: ["RayNeo", "Wispr", "CPT-4o", "Unity", "C#", "VR UX"],
+      tech: ["RayNeo", "Wispr", "GPT-4o", "Unity", "C#", "VR UX"],
       links: [
         { label: "GitHub Repo", url: "https://github.com/NSP13737/MITRealityHackRayNeo2026" },
         { label: "Devpost Page", url: "https://devpost.com/software/farmer-hand?ref_content=user-portfolio&ref_feature=in_progress" }
